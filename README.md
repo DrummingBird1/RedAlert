@@ -29,6 +29,8 @@ English · [עברית](README.he.md)
 
 > ⚠️ **This system is for information only and does not replace Home Front Command instructions.**
 
+> 🤖 This project is built with AI assistance and reviewed by the developer.
+
 ---
 
 ## 🎯 What is it?
