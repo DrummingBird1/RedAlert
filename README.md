@@ -531,3 +531,5 @@ PRs are welcome! See [CONTRIBUTING.md](.github/CONTRIBUTING.md): development env
 ⚠️ Always follow the instructions of the official security authorities
 
 </div>
+
+Made by Solvaris · [More games, extensions and tools](https://solvaris-website.vercel.app)

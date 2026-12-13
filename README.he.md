@@ -532,3 +532,5 @@ PRs מתקבלים בברכה! ראו [CONTRIBUTING.md](.github/CONTRIBUTING.md)
 ⚠️ פעל תמיד לפי הנחיות גורמי הביטחון הרשמיים
 
 </div>
+
+נוצר על ידי Solvaris · [עוד משחקים, תוספים וכלים](https://solvaris-website.vercel.app/he/)
