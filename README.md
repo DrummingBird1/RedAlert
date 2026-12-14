@@ -532,4 +532,4 @@ PRs are welcome! See [CONTRIBUTING.md](.github/CONTRIBUTING.md): development env
 
 </div>
 
-Made by Solvaris · [More games, extensions and tools](https://solvaris-website.vercel.app)
+Made by Solvaris · [More games, extensions and tools](https://solvaris-website.pages.dev)
