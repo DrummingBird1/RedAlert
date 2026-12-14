@@ -16,8 +16,8 @@ English · [עברית](README.he.md)
 [![PWA](https://img.shields.io/badge/PWA-Installable-5A0FC8)]()
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](.github/CONTRIBUTING.md)
 [![Ko-fi](https://img.shields.io/badge/Ko--fi-Support-FF5E5B?logo=kofi&logoColor=white)](https://ko-fi.com/idanlights)
-[![Buy Me a Coffee](https://img.shields.io/badge/Buy_Me_a_Coffee-Support-FFDD00?logo=buymeacoffee&logoColor=000)](https://buymeacoffee.com/MrIdan)
-[![Patreon](https://img.shields.io/badge/Patreon-Support-FF424D?logo=patreon&logoColor=white)](https://www.patreon.com/c/IdanLights)
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy_Me_a_Coffee-Support-FFDD00?logo=buymeacoffee&logoColor=000)](https://buymeacoffee.com/solvaris)
+[![Patreon](https://img.shields.io/badge/Patreon-Support-FF424D?logo=patreon&logoColor=white)](https://www.patreon.com/c/Solvaris)
 
 **🌐 [Live demo: red-alert-ten.vercel.app](https://red-alert-ten.vercel.app)**
 
@@ -499,8 +499,8 @@ The 🔗 button in the "About" tab uses `navigator.share` or the clipboard.
 The project is free and open source. If it helps you, you can support it in one of the following ways to cover servers and development:
 
 - **[☕ ko-fi.com/idanlights](https://ko-fi.com/idanlights)**
-- **[🍵 buymeacoffee.com/MrIdan](https://buymeacoffee.com/MrIdan)**
-- **[💛 patreon.com/c/IdanLights](https://www.patreon.com/c/IdanLights)**
+- **[🍵 buymeacoffee.com/solvaris](https://buymeacoffee.com/solvaris)**
+- **[💛 patreon.com/c/Solvaris](https://www.patreon.com/c/Solvaris)**
 
 Donation buttons also appear in every tab of the app (the full card, bilingual, in the "About" tab). To change the links, edit `DONATE_LINKS` in [index.html](index.html) (an empty array hides the card entirely).
 

@@ -15,8 +15,8 @@
 [![PWA](https://img.shields.io/badge/PWA-Installable-5A0FC8)]()
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](.github/CONTRIBUTING.md)
 [![Ko-fi](https://img.shields.io/badge/Ko--fi-Support-FF5E5B?logo=kofi&logoColor=white)](https://ko-fi.com/idanlights)
-[![Buy Me a Coffee](https://img.shields.io/badge/Buy_Me_a_Coffee-Support-FFDD00?logo=buymeacoffee&logoColor=000)](https://buymeacoffee.com/MrIdan)
-[![Patreon](https://img.shields.io/badge/Patreon-Support-FF424D?logo=patreon&logoColor=white)](https://www.patreon.com/c/IdanLights)
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy_Me_a_Coffee-Support-FFDD00?logo=buymeacoffee&logoColor=000)](https://buymeacoffee.com/solvaris)
+[![Patreon](https://img.shields.io/badge/Patreon-Support-FF424D?logo=patreon&logoColor=white)](https://www.patreon.com/c/Solvaris)
 
 [English](README.md) · עברית
 
@@ -500,8 +500,8 @@ scrape_configs:
 הפרויקט חינמי וקוד פתוח. אם הוא עוזר לכם — אפשר לתמוך באחת מהדרכים הבאות כדי לכסות שרתים ופיתוח:
 
 - **[☕ ko-fi.com/idanlights](https://ko-fi.com/idanlights)**
-- **[🍵 buymeacoffee.com/MrIdan](https://buymeacoffee.com/MrIdan)**
-- **[💛 patreon.com/c/IdanLights](https://www.patreon.com/c/IdanLights)**
+- **[🍵 buymeacoffee.com/solvaris](https://buymeacoffee.com/solvaris)**
+- **[💛 patreon.com/c/Solvaris](https://www.patreon.com/c/Solvaris)**
 
 כפתורי התרומה מופיעים גם בכל טאב באפליקציה (הכרטיס המלא, דו-לשוני, בטאב "אודות"). לשינוי הקישורים — ערכו את `DONATE_LINKS` ב-[index.html](index.html) (מערך ריק מסתיר את הכרטיס לגמרי).
 
