@@ -282,7 +282,30 @@ html.embed .defense.below-banner{top:38px!important}
 <div class="smod" id="setMod"><div class="sbox" role="dialog" aria-modal="true" aria-label="הגדרות"><div class="sh2"><span>⚙️ הגדרות</span><button class="sx" onclick="closeSet()" aria-label="סגור הגדרות">✕</button></div><div class="sg2"><div class="sgt">🌐 שפה</div><select class="ls" id="langS" onchange="setLang(this.value)"></select></div><div class="sg2"><div class="sgt">🔔 התראות</div><div class="sr"><div><div class="sl">מצב שקט</div><div class="sd">ללא צליל 23:00-07:00</div></div><label class="tg"><input type="checkbox" id="dndT" onchange="tglDND()"><span class="tgs"></span></label></div><div class="sr"><div><div class="sl">הכרזה קולית</div><div class="sd">TTS</div></div><label class="tg"><input type="checkbox" id="ttsT" onchange="tglTTS()"><span class="tgs"></span></label></div><div class="sr"><div><div class="sl">לולאת צופר</div><div class="sd">סירנה רציפה</div></div><label class="tg"><input type="checkbox" id="sirT" onchange="tglSir()"><span class="tgs"></span></label></div></div><div class="sg2"><div class="sgt">🔕 השתקה זמנית</div><div style="display:flex;gap:6px;flex-wrap:wrap"><button class="snbtn" onclick="snooze(30)">30 דק׳</button><button class="snbtn" onclick="snooze(60)">שעה</button><button class="snbtn" onclick="snooze(180)">3 שעות</button><button class="snbtn cancel" onclick="snoozeCancel()">ביטול</button></div><div id="snoozeStatus" style="font-size:10px;color:var(--orange);margin-top:8px;text-align:center;display:none"></div></div><div class="sg2"><div class="sgt">♿ נגישות</div><div class="sr"><div><div class="sl">ניגודיות גבוהה</div></div><label class="tg"><input type="checkbox" id="hcT" onchange="tglHC()"><span class="tgs"></span></label></div></div><div class="sg2"><div class="sgt">⭐ מועדפות</div><div id="favL" style="font-size:9px;color:var(--txtm);text-align:center;padding:6px">לחץ ⭐ ליד עיר</div></div><div class="sg2"><div class="sr"><div><div class="sl">שמירת היסטוריה</div><div class="sd">מחיקה אוטומטית של רשומות ישנות</div></div><select class="fs" id="retD" onchange="setRetention(this.value)" style="max-width:120px"><option value="">ללא הגבלה</option><option value="30">30 יום</option><option value="90">90 יום</option><option value="180">180 יום</option><option value="365">שנה</option></select></div></div><div id="setDn" style="padding:0 14px 12px"></div></div></div>
 <div class="smod" id="updMod"><div class="sbox" role="dialog" aria-modal="true" aria-label="מה חדש"><div class="sh2"><span data-i18n="whatsNew">מה חדש</span><button class="sx" onclick="closeUpdMod()" aria-label="סגור">✕</button></div><div class="sg2" id="updModBody"></div><div class="sg2" style="border-bottom:none"><button class="snbtn" style="width:100%" onclick="closeUpdMod()" data-i18n="gotIt">הבנתי</button></div></div></div>
 
-<script src="/lib.js"></script>
+<!-- Static demo (GitHub Pages): there is no server here, so the API is faked and every alert is made up. -->
+<script>
+if(location.hostname.endsWith('.github.io')){
+  const json=(data,status=200)=>Promise.resolve(new Response(JSON.stringify(data),{status,headers:{'Content-Type':'application/json'}}));
+  const realFetch=window.fetch.bind(window);
+  window.fetch=(input,init)=>{const path=new URL(input.url||input,location.href).pathname;
+    if(!path.startsWith('/api/'))return realFetch(input,init);
+    if(path==='/api/alerts')return json({alerts:[]});
+    if(path==='/api/health')return json({upstream_ok:true});
+    if(path==='/api/config')return json({});
+    if(path==='/api/oref/history')return json([]);
+    return json({},404)};
+  window.EventSource=class{constructor(){setTimeout(()=>{this.onopen&&this.onopen();setSt('live','הדגמה')},300)}close(){}};
+  addEventListener('load',()=>{
+    const bar=document.createElement('div');
+    bar.setAttribute('role','note');
+    bar.style.cssText='position:fixed;inset-inline:0;bottom:0;z-index:100000;background:#b45309;color:#fff;font:600 14px/1.5 Rubik,system-ui,sans-serif;text-align:center;padding:8px 12px';
+    bar.textContent='הדגמה בלבד: ההתרעות כאן מומצאות. לא להסתמך על הדף הזה. להתרעות אמת: פיקוד העורף. · Demo only, every alert here is made up.';
+    document.body.append(bar);
+    setTimeout(()=>demo(),1500);
+  });
+}
+</script>
+<script src="lib.js"></script>
 <script>
 const API=location.origin,MH=500,MM=200,AD=90000;
 // Lightweight client-error reporting — capped so a crash loop can't flood the server or the user's connection.
