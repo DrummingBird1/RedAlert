@@ -533,4 +533,4 @@ PRs מתקבלים בברכה! ראו [CONTRIBUTING.md](.github/CONTRIBUTING.md)
 
 </div>
 
-נוצר על ידי Solvaris · [עוד משחקים, תוספים וכלים](https://solvaris-website.vercel.app/he/)
+נוצר על ידי Solvaris · [עוד משחקים, תוספים וכלים](https://solvaris-website.pages.dev/he/)
