@@ -5,6 +5,12 @@ All notable changes to this project are documented here. Format loosely follows
 
 ## [Unreleased]
 
+### Added
+- A "by Solvaris" link in the About tab.
+
+### Security
+- Updated the transitive dev packages `cross-spawn`, `js-yaml` and `brace-expansion` in the lockfile.
+
 ### Fixed
 - **The GitHub Pages copy did not load** (`/lib.js` was requested from the domain root). It is now a clearly marked static demo: no server, made-up alerts, and a permanent warning bar. No change when served by `server.js`.
 
