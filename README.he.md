@@ -20,9 +20,9 @@
 
 [English](README.md) · עברית
 
-**🌐 [גרסה חיה — red-alert-ten.vercel.app](https://red-alert-ten.vercel.app)**
+**🌐 [הדגמה: drummingbird1.github.io/RedAlert](https://drummingbird1.github.io/RedAlert/)**
 
-> ⚠️ **האתר הזה אינו מקבל אזעקות אמיתיות.** פיקוד העורף חוסם בקשות מחוץ לישראל, ו-Vercel פועל מחו"ל — מאז v1.6.4 הוא מציג באנר אזהרה "אין חיבור למקור הנתונים" במקום "הכל שקט". להתראות אמיתיות הריצו את השרת מכתובת IP ישראלית (ראו [פריסה](#vercel-בשימוש-בפועל--זו-הגרסה-החיה-למעלה-ללא-אזעקות-אמיתיות)).
+> ⚠️ **ההדגמה מציגה אזעקות מומצאות בלבד.** זה עותק סטטי ב-GitHub Pages בלי שרת, ולכן הוא לא מקבל אזעקות אמיתיות, ופס אזהרה קבוע אומר זאת. להתראות אמיתיות הריצו את השרת מכתובת IP ישראלית (ראו [פריסה](#vercel-ללא-אזעקות-אמיתיות)).
 
 </div>
 
@@ -284,9 +284,9 @@ docker-compose logs -f
 
 ## ☁️ פריסה
 
-### Vercel (בשימוש בפועל — זו הגרסה החיה למעלה, **ללא אזעקות אמיתיות**)
+### Vercel (**ללא אזעקות אמיתיות**)
 
-הריפו מחובר ל-Vercel דרך אינטגרציית ה-GitHub שלה (Import Project ב-[vercel.com/new](https://vercel.com/new), zero-config — Vercel מזהה `"framework":"node"` אוטומטית, אין `vercel.json` בריפו). כל `git push` ל-`main` פורס ל-production; כל branch/PR מקבל preview deployment נפרד עם URL משלו. אין setup נוסף מעבר לחיבור הראשוני של הריפו לפרויקט ב-Vercel dashboard.
+הריפו מחובר ל-Vercel דרך אינטגרציית ה-GitHub שלה (Import Project ב-[vercel.com/new](https://vercel.com/new), zero-config — Vercel מזהה `"framework":"node"` אוטומטית, אין `vercel.json` בריפו). כל `git push` ל-`main` פורס ל-production; כל branch/PR מקבל preview deployment נפרד עם URL משלו. אין setup נוסף מעבר לחיבור הראשוני של הריפו לפרויקט ב-Vercel dashboard. נכון ל-2026-12-16 הפריסה הזו מושבתת (HTTP 402), וההדגמה הציבורית היא העותק ב-GitHub Pages שלמעלה.
 
 **⚠️ מגבלה ידועה (אומתה ב-2026-10-16)**: פיקוד העורף (Akamai) מחזיר "Access Denied" לבקשות ממרכזי נתונים מחוץ לישראל, ו-Vercel פועל מפרנקפורט/וושינגטון — השרת שם **אף פעם לא הצליח למשוך אזעקה אחת** (`last_poll_ago: null` ב-`/api/health`). עד v1.6.2 זה היה שקט לגמרי: `/api/health` החזיר `ok` והאפליקציה הציגה "מחובר" + "הכל שקט". מ-v1.6.4 `/api/health` מחזיר `status: "degraded"` + `upstream_ok: false` והלקוח מציג באנר אזהרה. כדי לקבל אזעקות אמיתיות צריך להריץ את השרת מכתובת IP ישראלית (מחשב בית, VPS ישראלי) ו/או להגדיר `FALLBACK_ALERT_URL`.
 
