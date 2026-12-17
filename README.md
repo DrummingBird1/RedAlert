@@ -15,11 +15,11 @@ English · [עברית](README.he.md)
 [![Docker](https://img.shields.io/badge/Docker-Ready-2496ED?logo=docker)](Dockerfile)
 [![PWA](https://img.shields.io/badge/PWA-Installable-5A0FC8)]()
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](.github/CONTRIBUTING.md)
-[![Ko-fi](https://img.shields.io/badge/Ko--fi-Support-FF5E5B?logo=kofi&logoColor=white)](https://ko-fi.com/idanlights)
+[![Ko-fi](https://img.shields.io/badge/Ko--fi-Support-FF5E5B?logo=kofi&logoColor=white)](https://ko-fi.com/solvaris1)
 [![Buy Me a Coffee](https://img.shields.io/badge/Buy_Me_a_Coffee-Support-FFDD00?logo=buymeacoffee&logoColor=000)](https://buymeacoffee.com/solvaris)
 [![Patreon](https://img.shields.io/badge/Patreon-Support-FF424D?logo=patreon&logoColor=white)](https://www.patreon.com/c/Solvaris)
 
-**🌐 [Live demo: red-alert-ten.vercel.app](https://red-alert-ten.vercel.app)**
+**🌐 [Live demo: drummingbird1.github.io/RedAlert](https://drummingbird1.github.io/RedAlert/)**
 
 > ⚠️ **The demo site does not receive real alerts.** The Home Front Command blocks requests from outside Israel, and Vercel runs abroad. Since v1.6.4 the site shows a "no connection to the data source" warning banner instead of "all quiet". For real alerts, run the server from an Israeli IP address (see [Deployment](#vercel-in-use--this-is-the-live-demo-above-no-real-alerts)).
 
@@ -498,7 +498,7 @@ The 🔗 button in the "About" tab uses `navigator.share` or the clipboard.
 
 The project is free and open source. If it helps you, you can support it in one of the following ways to cover servers and development:
 
-- **[☕ ko-fi.com/idanlights](https://ko-fi.com/idanlights)**
+- **[☕ ko-fi.com/solvaris1](https://ko-fi.com/solvaris1)**
 - **[🍵 buymeacoffee.com/solvaris](https://buymeacoffee.com/solvaris)**
 - **[💛 patreon.com/c/Solvaris](https://www.patreon.com/c/Solvaris)**
 
