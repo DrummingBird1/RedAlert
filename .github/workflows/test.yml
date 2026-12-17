@@ -65,7 +65,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'  # pnpm 11.25+ requires Node >=22.13; '20' crashes on node:sqlite
-      - uses: pnpm/action-setup@v4
+      - uses: pnpm/action-setup@v6
         with:
           version: 11
       - run: pnpm install --frozen-lockfile
