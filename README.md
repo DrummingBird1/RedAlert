@@ -19,7 +19,7 @@ English · [עברית](README.he.md)
 [![Buy Me a Coffee](https://img.shields.io/badge/Buy_Me_a_Coffee-Support-FFDD00?logo=buymeacoffee&logoColor=000)](https://buymeacoffee.com/solvaris)
 [![Patreon](https://img.shields.io/badge/Patreon-Support-FF424D?logo=patreon&logoColor=white)](https://www.patreon.com/c/Solvaris)
 
-**🌐 [Live demo: drummingbird1.github.io/RedAlert](https://drummingbird1.github.io/RedAlert/)**
+**🌐 [Live demo: solvaris-studio.github.io/RedAlert](https://solvaris-studio.github.io/RedAlert/)**
 
 > ⚠️ **The demo site does not receive real alerts.** The Home Front Command blocks requests from outside Israel, and Vercel runs abroad. Since v1.6.4 the site shows a "no connection to the data source" warning banner instead of "all quiet". For real alerts, run the server from an Israeli IP address (see [Deployment](#vercel-in-use--this-is-the-live-demo-above-no-real-alerts)).
 
@@ -40,7 +40,7 @@ A real-time web app that shows Home Front Command alerts on an interactive map. 
 ## 🚀 Quick start
 
 ```bash
-git clone https://github.com/DrummingBird1/RedAlert.git tzafir
+git clone https://github.com/solvaris-studio/RedAlert.git tzafir
 cd tzafir
 node server.js
 # → http://localhost:3000

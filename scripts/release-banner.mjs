@@ -48,7 +48,7 @@ const html = `<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-
     <div class="tag">ניטור התרעות פיקוד העורף בזמן אמת</div>
     <div class="pill">v${version}</div>
   </div>
-  <div class="foot">github.com/DrummingBird1/RedAlert</div>
+  <div class="foot">github.com/solvaris-studio/RedAlert</div>
 </body></html>`;
 
 const tmpHtml = join(mkdtempSync(join(tmpdir(), 'banner-')), 'banner.html');

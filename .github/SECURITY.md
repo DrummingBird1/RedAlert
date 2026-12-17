@@ -17,7 +17,7 @@ fixes land there first. (Versions before 1.0.0 were numbered 3.0.0–3.6.0; renu
 Please report security issues **privately** — do not open a public issue for an
 exploitable vulnerability.
 
-- Preferred: open a [GitHub Security Advisory](https://github.com/DrummingBird1/RedAlert/security/advisories/new)
+- Preferred: open a [GitHub Security Advisory](https://github.com/solvaris-studio/RedAlert/security/advisories/new)
   (Repository → Security → Report a vulnerability).
 - Include: affected file/endpoint, reproduction steps, impact, and a suggested fix if you have one.
 

@@ -1,7 +1,7 @@
 FROM node:20-alpine
 LABEL org.opencontainers.image.title="Tzafir"
 LABEL org.opencontainers.image.description="Real-time Pikud HaOref alert monitoring"
-LABEL org.opencontainers.image.source="https://github.com/DrummingBird1/RedAlert"
+LABEL org.opencontainers.image.source="https://github.com/solvaris-studio/RedAlert"
 LABEL org.opencontainers.image.licenses="MIT"
 
 WORKDIR /app

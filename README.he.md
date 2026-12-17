@@ -20,7 +20,7 @@
 
 [English](README.md) · עברית
 
-**🌐 [גרסה חיה — drummingbird1.github.io/RedAlert](https://drummingbird1.github.io/RedAlert/)**
+**🌐 [גרסה חיה — solvaris-studio.github.io/RedAlert](https://solvaris-studio.github.io/RedAlert/)**
 
 > ⚠️ **האתר הזה אינו מקבל אזעקות אמיתיות.** פיקוד העורף חוסם בקשות מחוץ לישראל, ו-Vercel פועל מחו"ל — מאז v1.6.4 הוא מציג באנר אזהרה "אין חיבור למקור הנתונים" במקום "הכל שקט". להתראות אמיתיות הריצו את השרת מכתובת IP ישראלית (ראו [פריסה](#vercel-בשימוש-בפועל--זו-הגרסה-החיה-למעלה-ללא-אזעקות-אמיתיות)).
 
@@ -41,7 +41,7 @@
 ## 🚀 הפעלה מהירה
 
 ```bash
-git clone https://github.com/DrummingBird1/RedAlert.git tzafir
+git clone https://github.com/solvaris-studio/RedAlert.git tzafir
 cd tzafir
 node server.js
 # → http://localhost:3000
