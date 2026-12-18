@@ -22,7 +22,7 @@ way. Please read [SECURITY.md](SECURITY.md) first if you're reporting a vulnerab
 ## Dev setup
 
 ```bash
-git clone https://github.com/DrummingBird1/RedAlert.git
+git clone https://github.com/solvaris-studio/RedAlert.git
 cd RedAlert
 node server.js          # → http://localhost:3000, no npm install needed
 ```

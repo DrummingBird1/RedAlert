@@ -388,13 +388,13 @@ All notable changes to this project are documented here. Format loosely follows
   (he/en/ar/ru), Docker + docker-compose, admin dashboard with Basic auth,
   health-check webhook, rate limiting, and file-based alert logging with rotation.
 
-[Unreleased]: https://github.com/DrummingBird1/RedAlert/compare/v1.6.1...HEAD
-[1.6.1]: https://github.com/DrummingBird1/RedAlert/compare/v1.6.0...v1.6.1
-[1.6.0]: https://github.com/DrummingBird1/RedAlert/compare/v1.5.0...v1.6.0
-[1.5.0]: https://github.com/DrummingBird1/RedAlert/compare/v1.4.1...v1.5.0
-[1.4.1]: https://github.com/DrummingBird1/RedAlert/compare/v1.4.0...v1.4.1
-[1.4.0]: https://github.com/DrummingBird1/RedAlert/compare/v1.3.0...v1.4.0
-[1.3.0]: https://github.com/DrummingBird1/RedAlert/compare/v1.2.0...v1.3.0
-[1.2.0]: https://github.com/DrummingBird1/RedAlert/compare/v1.1.0...v1.2.0
-[1.1.0]: https://github.com/DrummingBird1/RedAlert/compare/v1.0.0...v1.1.0
-[1.0.0]: https://github.com/DrummingBird1/RedAlert/releases/tag/v1.0.0
+[Unreleased]: https://github.com/solvaris-studio/RedAlert/compare/v1.6.1...HEAD
+[1.6.1]: https://github.com/solvaris-studio/RedAlert/compare/v1.6.0...v1.6.1
+[1.6.0]: https://github.com/solvaris-studio/RedAlert/compare/v1.5.0...v1.6.0
+[1.5.0]: https://github.com/solvaris-studio/RedAlert/compare/v1.4.1...v1.5.0
+[1.4.1]: https://github.com/solvaris-studio/RedAlert/compare/v1.4.0...v1.4.1
+[1.4.0]: https://github.com/solvaris-studio/RedAlert/compare/v1.3.0...v1.4.0
+[1.3.0]: https://github.com/solvaris-studio/RedAlert/compare/v1.2.0...v1.3.0
+[1.2.0]: https://github.com/solvaris-studio/RedAlert/compare/v1.1.0...v1.2.0
+[1.1.0]: https://github.com/solvaris-studio/RedAlert/compare/v1.0.0...v1.1.0
+[1.0.0]: https://github.com/solvaris-studio/RedAlert/releases/tag/v1.0.0

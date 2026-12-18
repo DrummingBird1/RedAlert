@@ -14,13 +14,13 @@
 [![Docker](https://img.shields.io/badge/Docker-Ready-2496ED?logo=docker)](Dockerfile)
 [![PWA](https://img.shields.io/badge/PWA-Installable-5A0FC8)]()
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](.github/CONTRIBUTING.md)
-[![Ko-fi](https://img.shields.io/badge/Ko--fi-Support-FF5E5B?logo=kofi&logoColor=white)](https://ko-fi.com/idanlights)
+[![Ko-fi](https://img.shields.io/badge/Ko--fi-Support-FF5E5B?logo=kofi&logoColor=white)](https://ko-fi.com/solvaris1)
 [![Buy Me a Coffee](https://img.shields.io/badge/Buy_Me_a_Coffee-Support-FFDD00?logo=buymeacoffee&logoColor=000)](https://buymeacoffee.com/solvaris)
 [![Patreon](https://img.shields.io/badge/Patreon-Support-FF424D?logo=patreon&logoColor=white)](https://www.patreon.com/c/Solvaris)
 
 [English](README.md) · עברית
 
-**🌐 [הדגמה: drummingbird1.github.io/RedAlert](https://drummingbird1.github.io/RedAlert/)**
+**🌐 [הדגמה: solvaris-studio.github.io/RedAlert](https://solvaris-studio.github.io/RedAlert/)**
 
 > ⚠️ **ההדגמה מציגה אזעקות מומצאות בלבד.** זה עותק סטטי ב-GitHub Pages בלי שרת, ולכן הוא לא מקבל אזעקות אמיתיות, ופס אזהרה קבוע אומר זאת. להתראות אמיתיות הריצו את השרת מכתובת IP ישראלית (ראו [פריסה](#vercel-ללא-אזעקות-אמיתיות)).
 
@@ -41,7 +41,7 @@
 ## 🚀 הפעלה מהירה
 
 ```bash
-git clone https://github.com/DrummingBird1/RedAlert.git tzafir
+git clone https://github.com/solvaris-studio/RedAlert.git tzafir
 cd tzafir
 node server.js
 # → http://localhost:3000
@@ -499,7 +499,7 @@ scrape_configs:
 
 הפרויקט חינמי וקוד פתוח. אם הוא עוזר לכם — אפשר לתמוך באחת מהדרכים הבאות כדי לכסות שרתים ופיתוח:
 
-- **[☕ ko-fi.com/idanlights](https://ko-fi.com/idanlights)**
+- **[☕ ko-fi.com/solvaris1](https://ko-fi.com/solvaris1)**
 - **[🍵 buymeacoffee.com/solvaris](https://buymeacoffee.com/solvaris)**
 - **[💛 patreon.com/c/Solvaris](https://www.patreon.com/c/Solvaris)**
 

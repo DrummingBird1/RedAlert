@@ -316,7 +316,7 @@ window.addEventListener('unhandledrejection',e=>reportClientError('unhandledreje
 const APP_VERSION='1.6.5'; // bump alongside package.json; drives the "what's new" popup in checkWhatsNew()
 // Donation links — rendered as a row of buttons everywhere the donate card/mini appears. Empty array hides them.
 const DONATE_LINKS=[
-  {n:'Ko-fi',i:'☕',url:'https://ko-fi.com/idanlights',cls:'kofi'},
+  {n:'Ko-fi',i:'☕',url:'https://ko-fi.com/solvaris1',cls:'kofi'},
   {n:'Buy Me a Coffee',i:'🍵',url:'https://buymeacoffee.com/solvaris',cls:'bmc'},
   {n:'Patreon',i:'💛',url:'https://www.patreon.com/c/Solvaris',cls:'patreon'}
 ];
@@ -685,7 +685,7 @@ const CHANGES=[
   {v:'1.3.0',d:'2026-07-23',items:['🏷️ מיתוג מחודש: הפרויקט נקרא כעת "צפיר"','🌍 10 שפות נוספות: אמהרית, תיגרינית, תאילנדית, טאגלוג, אוקראינית, צרפתית, ספרדית, רומנית, הינדי וסינית','📜 טאב היסטוריה חדש — כל האזעקות מ-IndexedDB, לא רק ה-500 האחרונות בזיכרון','🔍 חיפוש לפי יישוב','🎙️ תוקן באג בהכרזה הקולית — כעת מקריאה יחד את כל הערים החדשות, לא רק את האחרונה','🛰️ שכבת לוויין חינמית למפה (Esri, ללא מפתח API)','🕐 שעון דיגיטלי בכותרת','📢 אינטגרציית Discord webhook (הגדרה עצמאית בצד השרת)','💛 כפתור תרומת Patreon מופיע כעת בכל התפריטים','🆕 טאב "עדכונים" הזה, כולל פופאפ "מה חדש" חד-פעמי']},
 ];
 function renderUpdatesTab(){
-  document.getElementById('sbC').innerHTML=`<div class="ab">${CHANGES.map(c=>`<div class="upd-v"><div class="upd-vh"><span>v${c.v}</span><span class="upd-d">${c.d}</span></div><ul class="upd-l">${c.items.map(i=>`<li>${i}</li>`).join('')}</ul></div>`).join('')}<div style="text-align:center;font-size:9px;color:var(--txtm);margin:6px 0"><a href="https://github.com/DrummingBird1/RedAlert/blob/main/CHANGELOG.md" target="_blank" rel="noopener" style="color:inherit">📄 CHANGELOG.md — ${t('more')}</a></div>${donateMini()}</div>`;
+  document.getElementById('sbC').innerHTML=`<div class="ab">${CHANGES.map(c=>`<div class="upd-v"><div class="upd-vh"><span>v${c.v}</span><span class="upd-d">${c.d}</span></div><ul class="upd-l">${c.items.map(i=>`<li>${i}</li>`).join('')}</ul></div>`).join('')}<div style="text-align:center;font-size:9px;color:var(--txtm);margin:6px 0"><a href="https://github.com/solvaris-studio/RedAlert/blob/main/CHANGELOG.md" target="_blank" rel="noopener" style="color:inherit">📄 CHANGELOG.md — ${t('more')}</a></div>${donateMini()}</div>`;
 }
 
 // One-time "what's new" popup — shown to returning visitors only (not first-ever load) when
