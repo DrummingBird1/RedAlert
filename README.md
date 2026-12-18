@@ -19,9 +19,9 @@ English · [עברית](README.he.md)
 [![Buy Me a Coffee](https://img.shields.io/badge/Buy_Me_a_Coffee-Support-FFDD00?logo=buymeacoffee&logoColor=000)](https://buymeacoffee.com/solvaris)
 [![Patreon](https://img.shields.io/badge/Patreon-Support-FF424D?logo=patreon&logoColor=white)](https://www.patreon.com/c/Solvaris)
 
-**🌐 [Live demo: solvaris-studio.github.io/RedAlert](https://solvaris-studio.github.io/RedAlert/)**
+**🌐 [Demo: solvaris-studio.github.io/RedAlert](https://solvaris-studio.github.io/RedAlert/)**
 
-> ⚠️ **The demo site does not receive real alerts.** The Home Front Command blocks requests from outside Israel, and Vercel runs abroad. Since v1.6.4 the site shows a "no connection to the data source" warning banner instead of "all quiet". For real alerts, run the server from an Israeli IP address (see [Deployment](#vercel-in-use--this-is-the-live-demo-above-no-real-alerts)).
+> ⚠️ **The demo shows made-up alerts only.** It is a static copy on GitHub Pages with no server, so it never receives real alerts; a permanent warning bar says so. For real alerts, run the server from an Israeli IP address (see [Deployment](#vercel-no-real-alerts)).
 
 </div>
 
@@ -283,9 +283,9 @@ docker-compose logs -f
 
 ## ☁️ Deployment
 
-### Vercel (in use — this is the live demo above, **no real alerts**)
+### Vercel (**no real alerts**)
 
-The repo is connected to Vercel through its GitHub integration (Import Project at [vercel.com/new](https://vercel.com/new), zero-config: Vercel detects `"framework":"node"` automatically, and there is no `vercel.json` in the repo). Every `git push` to `main` deploys to production; every branch/PR gets its own preview deployment with its own URL. There is no setup beyond the initial connection of the repo to the project in the Vercel dashboard.
+The repo is connected to Vercel through its GitHub integration (Import Project at [vercel.com/new](https://vercel.com/new), zero-config: Vercel detects `"framework":"node"` automatically, and there is no `vercel.json` in the repo). Every `git push` to `main` deploys to production; every branch/PR gets its own preview deployment with its own URL. There is no setup beyond the initial connection of the repo to the project in the Vercel dashboard. As of 2026-12-16 that deployment is disabled (HTTP 402), and the public demo is the GitHub Pages copy above.
 
 **⚠️ Known limitation (verified 2026-10-16)**: the Home Front Command (Akamai) returns "Access Denied" for requests from data centers outside Israel, and Vercel runs in Frankfurt/Washington. The server there **has never pulled a single alert** (`last_poll_ago: null` in `/api/health`). Up to v1.6.2 this was completely silent: `/api/health` returned `ok` and the app showed "connected" and "all quiet". From v1.6.4 `/api/health` returns `status: "degraded"` plus `upstream_ok: false`, and the client shows a warning banner. To receive real alerts you need to run the server from an Israeli IP address (a home computer, an Israeli VPS) and/or set `FALLBACK_ALERT_URL`.
 
